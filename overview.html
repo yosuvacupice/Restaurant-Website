@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurent Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_part_1">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="reservation.html" class="header_link_active">Reservation</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="help.html">Help</a></li>
+            </ul>
+        </div>
+        <div class="header_part_2">
+            <div class="header_part_2_section_1">
+                <h2>Book<span>mytable</span></h2>
+                <h3>Never wait for your meal</h3>
+            </div>
+            <div class="header_part_2_section_2">
+                <input type="text" placeholder="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="header_part_2_section_3">
+                <i class="fa-regular fa-bell"></i>
+                <i class="fa-solid fa-headset" onclick="window.location.href='contact.html'"></i>
+                <i class="fa-regular fa-heart heart_change_icon" onclick="window.location.href='whitelist.html'"></i>
+                <img src="assets/Photo by Dani.png" alt="Profile Image">
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================== OVERVIEW SECTION 1 ===================== -->
+    <div class="overview_section_1">
+        <div class="overview_section_1_left">
+            <img src="assets/Frame 30681.png" alt="Overview Section 1 Image">
+        </div>
+        <div class="overview_section_1_right">
+            <i class="fa-regular fa-heart heart_change_icon"></i>
+            <h2>Grant Buffet</h2>
+            <h3>Upper Ground Floor,East court, Phoenix Market City, <br> Viman nagar, Chennai..</h3>
+            <p>North Indian,Mohali, Italian,BBQ</p>
+            <p>Cost for two : Rs.1000</p>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+    </div>
+
+    <!-- ====================== OVERVIEW SECTION 2 ===================== -->
+    <div class="overview_section_2" id="overview-section">
+        <div class="overview_section_2_flex">
+            <button>Overview Restaurent</button>
+            <button id="open-menu-card-section">Menu Card</button>
+        </div>
+        <div class="overview_section_2_container">
+            <div class="overview_section_2_left">
+                <i class="fa-solid fa-blender-phone"></i>
+                <div>
+                    <h2>Grant Buffet Overview</h2>
+                </div>
+                <div>
+                    <h3>Phone Number</h3>
+                    <p>39883983923</p>
+                </div>
+                <div>
+                    <h3>Cuisines</h3>
+                    <p>North Indian, Mohali, Italian, BBQ</p>
+                </div>
+                <div>
+                    <h3>Average Cost</h3>
+                    <p><i class="fa-solid fa-indian-rupee-sign"></i><span>1000</span> for two peoples (approx.)</p>
+                </div>
+                <div>
+                    <h3>Famous for</h3>
+                    <p>Decor, Live Music, Live Grill, Mutton</p>
+                    <p>Roganjosh, Naan, Dahi Vada, Salads, Kulfi,</p>
+                    <p>Chikken Tikka</p>
+                </div>
+            </div>
+            <div class="overview_section_2_right">
+                <div>
+                    <h2>Opening hours</h2>
+                    <p><i class="fa-regular fa-alarm-clock"></i>12noon - 3pm, 7pm - 11pm</p>
+                </div>
+                <div>
+                    <h2>Address</h2>
+                    <p>Upper Ground Floor, East Court,Phoenix,</p>
+                    <p>Market City, Viman nagar,</p>
+                    <p>Chennai - 623088</p>
+                    <div class="section_5_left overview_section_2_map">
+                        <div class="section_5_left_flex">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <h3>
+                                <span>G</span><span>O</span>
+                                <span>O</span><span>G</span><span>L</span><span>E</span>
+                            </h3>
+                        </div>
+                        <div class="section_5_left_flex">
+                            <i class="fa-solid fa-phone"></i>
+                            <h2>(123) 8940-985498</h2>
+                        </div>
+                        <div class="section_5_left_flex">
+                            <i class="fa-solid fa-envelope"></i>
+                            <h2>Info@Bookmytable.com</h2>
+                        </div>
+                        <div class="section_5_left_flex">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <h2>Chennai 54375387</h2>
+                        </div>
+                    </div>
+                    <button onclick="window.location.href='payment.html'">Reserve Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- ====================== MENU CARD SECTION ====================== -->
+        <div class="menu_card_section" id="menu-card-section">
+            <div class="menu_card_buttons">
+                <button id="open-overview-section">Overview Restaurent</button>
+                <button>Menu Card</button>
+            </div>
+            <h2>Our Menu Card</h2>
+            <div class="menu_card_section_flex">
+                <h3>Starters</h3>
+                <h3>Main course</h3>
+                <h3>Desserts</h3>
+                <h3>Bevrages</h3>
+            </div>
+            <div class="menu_card_container">
+                <div class="menu_card">
+                    <img src="assets/unsplash_O-hiJTQDa0I.png" alt="Panno Catto">
+                    <div>
+                        <i class="fa-solid fa-heart heart_change_icon"></i>
+                        <h2>Panno Catto</h2>
+                        <p>₹240</p>
+                        <button onclick="window.location.href='whitelist.html'">Add Item</button>
+                    </div>
+                </div>
+                <div class="menu_card">
+                    <img src="assets/unsplash_jq02JcjxDik.png" alt="Brownie Ice">
+                    <div>
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Brownie Ice</h2>
+                        <p>₹280</p>
+                        <button>Add Item</button>
+                    </div>
+                </div>
+                <div class="menu_card">
+                    <img src="assets/unsplash_dpKWiCh7g0U.png" alt="Chesse Cake">
+                    <div>
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Chesse Cake</h2>
+                        <p>₹280</p>
+                        <button>Add Item</button>
+                    </div>
+                </div>
+                <div class="menu_card">
+                    <img src="assets/unsplash_4doynaKi3N8.png" alt="Apple Pie">
+                    <div>
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Apple Pie</h2>
+                        <p>₹240</p>
+                        <button>Add Item</button>
+                    </div>
+                </div>
+                <div class="menu_card">
+                    <img src="assets/unsplash_jKCy1UKE-4Y.png" alt="Gulab Jamun">
+                    <div>
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Gulab Jamun</h2>
+                        <p>₹240</p>
+                        <button>Add Item</button>
+                    </div>
+                </div>
+                <div class="menu_card">
+                    <img src="assets/unsplash_pkR5R4tcTq8.png" alt="Creme Bruele">
+                    <div>
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Creme Bruele</h2>
+                        <p>₹240</p>
+                        <button>Add Item</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!-- ====================== FOOTER ====================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_section_1">
+                <div class="footer_section_1_part_1">
+                    <h2>Company</h2>
+                    <ul>
+                        <li>About Us</li>
+                        <li>Contact Us</li>
+                        <li>Customer Reviews</li>
+                        <li>Add Your Restaurent</li>
+                    </ul>
+                </div>
+                <div class="footer_section_1_part_2">
+                    <h2>Policy Info</h2>
+                    <ul>
+                        <li>Terms & Conditions</li>
+                        <li>Cookies Policy</li>
+                        <li>Cancellation Policy</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+                <div class="footer_section_1_part_3">
+                    <h2>Cities</h2>
+                    <ul>
+                        <li>Chennai</li>
+                        <li>Banglore</li>
+                        <li>Hyderabad</li>
+                        <li>Mumbai</li>
+                    </ul>
+                </div>
+                <div class="footer_section_1_part_4">
+                    <h2>Help</h2>
+                    <ul>
+                        <li>Booking Status</li>
+                        <li>Add Restaurent</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer_section_2">
+                <div>
+                    <h3>Restaurent in Chennai</h3>
+                    <h3>Restaurent in Pune</h3>
+                </div>
+                <div>
+                    <h3>Restaurent in Bangalore</h3>
+                    <h3>Restaurent in Kolkata</h3>
+                </div>
+                <div>
+                    <h3>Restaurent in Hyderabad</h3>
+                    <h3>Restaurent in Mumbai</h3>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <div></div>
+            <div class="footer_bottom_part_1">
+                <h2>© 2025 Book My Table.Co.in. All rights reserved.</h2>
+                <div class="footer_bottom_part_1_social_links">
+                    <i class="fa-brands fa-facebook" style="color: #4d74b3;"></i>
+                    <i class="fa-brands fa-twitter" style="color: #28a5ff;"></i>
+                    <i class="fa-brands fa-instagram" style="color: #b947b2;"></i>
+                </div>
+            </div>
+            <div class="footer_bottom_part_2">
+                <div>
+                    <i class="fa-solid fa-phone"></i>
+                    <h2>(123) 8940-985498</h2>
+                </div>
+                <div>
+                    <i class="fa-solid fa-envelope"></i>
+                    <h2>Info@Bookmytable.com</h2>
+                </div>
+                <div>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h2>Chennai 54375387</h2>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ====================== JAVASCRIPT ===================== -->
+    <script>
+        // HEART CHANGER
+        const allHearts = document.querySelectorAll(".heart_change_icon");
+        allHearts.forEach(heart => {
+            heart.addEventListener("click", () => {
+                heart.classList.toggle("fa-regular");
+                heart.classList.toggle("fa-solid");
+            });
+        });
+
+        // MENU AND OVERVIEW
+        const overviewSection = document.getElementById("overview-section");
+        const menuCardSection = document.getElementById("menu-card-section");
+        const openMenuBtn = document.getElementById("open-menu-card-section");
+        const openOverviewBtn = document.getElementById("open-overview-section");
+        openMenuBtn.addEventListener("click", () => {
+            overviewSection.style.display = "none";
+            menuCardSection.style.display = "block";
+        });
+        openOverviewBtn.addEventListener("click", () => {
+            menuCardSection.style.display = "none";
+            overviewSection.style.display = "block";
+        });
+    </script>
+</body>
+</html>

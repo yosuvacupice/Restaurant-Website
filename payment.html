@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurent Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_part_1">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="help.html">Help</a></li>
+            </ul>
+        </div>
+        <div class="header_part_2">
+            <div class="header_part_2_section_1">
+                <h2>Book<span>mytable</span></h2>
+                <h3>Never wait for your meal</h3>
+            </div>
+            <div class="header_part_2_section_2">
+                <input type="text" placeholder="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="header_part_2_section_3">
+                <i class="fa-regular fa-bell"></i>
+                <i class="fa-solid fa-headset" onclick="window.location.href='contact.html'"></i>
+                <i class="fa-regular fa-heart heart_change_icon" onclick="window.location.href='whitelist.html'"></i>
+                <img src="assets/Photo by Dani.png" alt="Profile Image">
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================== PAYMENT CONTAINER 1 ===================== -->
+    <div class="payment_container_1" id="payment-container-1">
+        <img src="assets/unsplash_52PwQRmhdc0.png" alt="Payment Container 1 Image">
+        <h2>Reservation Table</h2>
+        <div class="payment_container_1_section">
+            <div class="payment_container_1_left">
+                <div>
+                    <input type="text" placeholder="Select Location" class="payment_placeholder">
+                </div>
+                <div>
+                    <h2>Name</h2>
+                    <input type="text" placeholder="" class="payment_placeholder">
+                </div>
+                <div>
+                    <h2>Mobile</h2>
+                    <input type="number" placeholder="" class="payment_placeholder">
+                </div>
+                <div>
+                    <h2>Time</h2>
+                    <input type="text" placeholder="" class="payment_placeholder">
+                </div>
+            </div>
+            <div class="payment_container_1_right" class="payment_placeholder">
+                <div></div>
+                <div>
+                    <h2>Email</h2>
+                    <input type="email" placeholder="" class="payment_placeholder">
+                </div>
+                <div>
+                    <h2>Date</h2>
+                    <input type="text" placeholder="" class="payment_placeholder">
+                </div>
+                <div>
+                    <button id="open-payment-container-2">Submit to Pay</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====================== PAYMENT CONTAINER 2 ===================== -->
+    <div class="payment_container_2" id="payment-container-2">
+        <h2>Payment Selection</h2>
+        <div class="payment_container_2_section">
+            <div class="payment_container_2_left">
+                <img src="assets/unsplash_yTUYqXfIL80.png" alt="Payment Container 2 Image">
+            </div>
+            <div class="payment_container_2_right">
+                <h2>Payment Selection <i class="fa-solid fa-chevron-down" id="payment_toggle_icon"></i></h2>
+                <div class="payment_options" id="payment_options_box">
+                    <p id="open-payment-container-3">Credit card</p>
+                    <p>Debit card</p>
+                    <p>Google pay</p>
+                    <p>UPI</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====================== PAYMENT CONTAINER 3 ===================== -->
+    <div class="payment_container_3" id="payment-container-3">
+        <h2>Payment Selection</h2>
+        <div class="payment_container_3_section">
+            <div class="payment_container_3_left">
+                <img src="assets/unsplash_yTUYqXfIL80.png" alt="Payment Container 3 Image">
+            </div>
+            <div class="payment_container_3_right">
+                <div class="payment_container_3_right_flex">
+                    <div>
+                        <h2>Card Holder Name</h2>
+                        <input type="text" placeholder="" class="payment_placeholder">
+                    </div>
+                    <div>
+                        <h2>Card Number</h2>
+                        <input type="number" placeholder="" class="payment_placeholder">
+                    </div>
+                </div>
+                <div class="payment_container_3_right_flex">
+                    <div>
+                        <h2>Expiry Date</h2>
+                        <input type="text" placeholder="" class="payment_placeholder">
+                    </div>
+                    <div>
+                        <h2>Cvv</h2>
+                        <input type="password" placeholder="" class="payment_placeholder">
+                        <div class="payment_container_3_right_button">
+                            <button id="open-payment-container-4">Proceed</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====================== PAYMENT CONTAINER 4 ===================== -->
+    <div class="payment_container_4" id="payment-container-4">
+        <i class="fa-solid fa-check"></i>
+        <h2>Reservation Confirmed</h2>
+        <h3>Your table has been reserved.</h3>
+        <h2>A Confirmation email has been sent to:</h2>
+        <h2>amjaann@gmail.com</h2>
+        <img src="assets/unsplash_iqde_OqSVM8.png" alt="Payment Container 4 Image">
+    </div>
+
+    <!-- ====================== FOOTER ====================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_section_1">
+                <div class="footer_section_1_part_1">
+                    <h2>Company</h2>
+                    <ul>
+                        <li>About Us</li>
+                        <li>Contact Us</li>
+                        <li>Customer Reviews</li>
+                        <li>Add Your Restaurent</li>
+                    </ul>
+                </div>
+                <div class="footer_section_1_part_2">
+                    <h2>Policy Info</h2>
+                    <ul>
+                        <li>Terms & Conditions</li>
+                        <li>Cookies Policy</li>
+                        <li>Cancellation Policy</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+                <div class="footer_section_1_part_3">
+                    <h2>Cities</h2>
+                    <ul>
+                        <li>Chennai</li>
+                        <li>Banglore</li>
+                        <li>Hyderabad</li>
+                        <li>Mumbai</li>
+                    </ul>
+                </div>
+                <div class="footer_section_1_part_4">
+                    <h2>Help</h2>
+                    <ul>
+                        <li>Booking Status</li>
+                        <li>Add Restaurent</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer_section_2">
+                <div>
+                    <h3>Restaurent in Chennai</h3>
+                    <h3>Restaurent in Pune</h3>
+                </div>
+                <div>
+                    <h3>Restaurent in Bangalore</h3>
+                    <h3>Restaurent in Kolkata</h3>
+                </div>
+                <div>
+                    <h3>Restaurent in Hyderabad</h3>
+                    <h3>Restaurent in Mumbai</h3>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <div></div>
+            <div class="footer_bottom_part_1">
+                <h2>© 2025 Book My Table.Co.in. All rights reserved.</h2>
+                <div class="footer_bottom_part_1_social_links">
+                    <i class="fa-brands fa-facebook" style="color: #4d74b3;"></i>
+                    <i class="fa-brands fa-twitter" style="color: #28a5ff;"></i>
+                    <i class="fa-brands fa-instagram" style="color: #b947b2;"></i>
+                </div>
+            </div>
+            <div class="footer_bottom_part_2">
+                <div>
+                    <i class="fa-solid fa-phone"></i>
+                    <h2>(123) 8940-985498</h2>
+                </div>
+                <div>
+                    <i class="fa-solid fa-envelope"></i>
+                    <h2>Info@Bookmytable.com</h2>
+                </div>
+                <div>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h2>Chennai 54375387</h2>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ====================== JAVASCRIPT ===================== -->
+    <script>
+        // HEART CHANGER
+        const allHearts = document.querySelectorAll(".heart_change_icon");
+        allHearts.forEach(heart => {
+            heart.addEventListener("click", () => {
+                heart.classList.toggle("fa-regular");
+                heart.classList.toggle("fa-solid");
+            });
+        });
+
+        // INPUT CHANGE
+        const paymentFields = document.querySelectorAll(".payment_placeholder");
+        const placeholders = [
+            "Egmore",
+            "Amjath Althaf",
+            "+91 7867980688",
+            "3:00Pm",
+            "amjaann@gmail.com",
+            "17/07/2025",
+            "Amjath Althaf",
+            "609864790",
+            "22/09/2029",
+            "...",
+        ];
+        paymentFields.forEach((field, index) => {
+            field.addEventListener("click", () => {
+                setTimeout(() => {
+                    field.placeholder = placeholders[index];
+                }, 1000);
+            });
+        });
+
+        // PAYMENT OPTIONS
+        const paymentArrow = document.getElementById("payment_toggle_icon");
+        const paymentBox = document.getElementById("payment_options_box");
+        let paymentOpen = false;
+        paymentArrow.addEventListener("click", () => {
+            paymentOpen = !paymentOpen;
+
+            if (paymentOpen) {
+                paymentBox.style.display = "block";
+                paymentArrow.style.transform = "rotate(180deg)";
+            } else {
+                paymentBox.style.display = "none";
+                paymentArrow.style.transform = "rotate(0deg)";
+            }
+        });
+
+        // PAYMENT CONTAINER
+        const c1 = document.getElementById("payment-container-1");
+        const c2 = document.getElementById("payment-container-2");
+        const c3 = document.getElementById("payment-container-3");
+        const c4 = document.getElementById("payment-container-4");
+        function showContainer(container) {
+            c1.style.display = "none";
+            c2.style.display = "none";
+            c3.style.display = "none";
+            c4.style.display = "none";
+
+            container.style.display = "block";
+        }
+        document.getElementById("open-payment-container-2")
+        .addEventListener("click", () => {
+            showContainer(c2);
+        });
+        document.getElementById("open-payment-container-3")
+        .addEventListener("click", () => {
+            showContainer(c3);
+        });
+        document.getElementById("open-payment-container-4")
+        .addEventListener("click", () => {
+            showContainer(c4);
+        });
+    </script>
+</body>
+</html>
